@@ -1,0 +1,67 @@
+.blank,
+.stage {
+  background: radial-gradient(ellipse at center, #19384a, #0c1d2a);
+  color: #eefaff;
+  border-radius: 17px;
+  min-height: 52vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  justify-items: center;
+  gap: 0.65rem;
+  padding: 1.5rem;
+}
+.blank svg {
+  color: #69d8c7;
+}
+.blank p {
+  color: #c3d8e2;
+}
+.bench {
+  display: grid;
+  grid-template-columns: minmax(220px, 22%) minmax(0, 1fr) minmax(220px, 22%);
+  gap: 0.7rem;
+}
+.bench .panel {
+  margin: 0;
+  max-height: 78vh;
+  overflow: auto;
+  padding: 1rem;
+}
+.stage {
+  position: relative;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  height: 62vh;
+}
+.stage canvas {
+  position: absolute;
+  inset: 0;
+}
+.overlay,
+.tag {
+  position: absolute;
+  z-index: 1;
+  top: 1rem;
+  left: 1rem;
+}
+.tag {
+  background: #041725de;
+  color: white;
+  padding: 0.35rem;
+  border-radius: 5px;
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+}
+.overlay {
+  color: var(--text);
+}
+@media (max-width: 1000px) {
+  .bench {
+    grid-template-columns: 1fr;
+  }
+  .bench .panel {
+    max-height: 35vh;
+  }
+}

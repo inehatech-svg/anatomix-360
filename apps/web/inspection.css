@@ -1,0 +1,103 @@
+.inspection {
+  display: grid;
+  grid-template-columns: minmax(200px, 18%) minmax(0, 1fr) minmax(235px, 23%);
+  gap: 1rem;
+  align-items: start;
+}
+.inspection .panel {
+  overflow-wrap: anywhere;
+  margin: 0;
+  padding: 1.1rem;
+  max-height: 78vh;
+  overflow: auto;
+}
+.inspection + article {
+  overflow-wrap: anywhere;
+}
+.inspection .row {
+  margin: 0.3rem 0 0.9rem;
+}
+.inspection .stage {
+  height: clamp(510px, 68vh, 1024px);
+}
+.inspection .group {
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--line);
+}
+.group label {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  cursor: pointer;
+}
+.group label small {
+  margin-inline-start: auto;
+}
+.group label i {
+  height: 0.75rem;
+  width: 0.75rem;
+  border-radius: 3px;
+}
+.inspection input[type="range"] {
+  padding: 0;
+  accent-color: var(--sea);
+}
+.inspection section .row {
+  margin-top: 0.7rem;
+}
+.inspection section select {
+  width: auto;
+  margin: 0;
+}
+.viewbox {
+  position: relative;
+}
+.watermark {
+  position: absolute;
+  inset-inline-start: 1rem;
+  bottom: 0.75rem;
+  background: #081822da;
+  color: #eef9ff;
+  padding: 0.35rem 0.65rem;
+  pointer-events: none;
+  border-radius: 5px;
+  font-size: 0.69rem;
+  letter-spacing: 0.09em;
+}
+.inspection p {
+  font-size: 0.88rem;
+}
+.inspection .matching button {
+  overflow-wrap: anywhere;
+  display: grid;
+  text-align: start;
+  justify-content: stretch;
+  width: 100%;
+  margin: 0.35rem 0;
+  gap: 0.2rem;
+}
+.inspection .matching button small {
+  font-weight: 450;
+}
+article a {
+  color: var(--sea);
+}
+@media (max-width: 1000px) {
+  .inspection {
+    display: flex;
+    flex-direction: column;
+  }
+  .inspection > * {
+    width: 100%;
+  }
+  .inspection section {
+    order: -1;
+  }
+  .inspection .panel {
+    max-height: 46vh;
+  }
+  .inspection .stage {
+    height: 56vh;
+    min-height: 360px;
+  }
+}

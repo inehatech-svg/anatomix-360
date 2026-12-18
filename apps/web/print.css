@@ -1,0 +1,33 @@
+.print {
+  display: none;
+}
+@page {
+  size: A4;
+  margin: 17mm;
+  @bottom-right {
+    content: counter(page);
+  }
+}
+@media print {
+  #root {
+    display: none;
+  }
+  .print {
+    display: block;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+  .print p {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    break-inside: avoid;
+    color: black;
+  }
+  body,
+  html {
+    background: white !important;
+  }
+}
+:fullscreen .welcome {
+  font-size: 1.5rem;
+}

@@ -1,0 +1,266 @@
+.account-directory,
+.password-page {
+  max-width: 1140px;
+  margin: auto;
+  overflow-wrap: anywhere;
+}
+.directory-head,
+.directory-tabs,
+.department-row,
+.password-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+.directory-head,
+.password-hint {
+  justify-content: space-between;
+}
+.directory-head p {
+  margin: 0.25rem 0;
+}
+.directory-table {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  margin-top: 1.5rem;
+  overflow: hidden;
+}
+.directory-tabs {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+.directory-tabs button:last-child {
+  margin-inline-start: auto;
+}
+.directory-tabs button:not([aria-pressed="true"]),
+.manage-actions button:not([aria-pressed="true"]) {
+  border-color: transparent;
+}
+.directory-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.2fr 1fr;
+  gap: 0.75rem;
+  padding: 1.2rem;
+}
+.directory-filters label {
+  position: relative;
+  min-width: 0;
+}
+.directory-filters svg {
+  position: absolute;
+  inset-inline-start: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  color: var(--sub);
+}
+.directory-filters input {
+  padding-inline-start: 2.5rem;
+}
+.directory-filters :is(input, select) {
+  margin: 0;
+  height: 100%;
+  font-size: 0.91rem;
+}
+.account-row,
+.department-row {
+  border-top: 1px solid var(--line);
+  padding: 0.85rem 1.35rem;
+  font-size: 0.93rem;
+}
+.account-row {
+  display: grid;
+  grid-template-columns: 1.35fr 1.3fr 1fr 1fr 104px;
+  align-items: center;
+  gap: 1rem;
+}
+.account-row > * {
+  min-width: 0;
+}
+.account-row:hover,
+.account-row.labels {
+  background: var(--bg);
+}
+.account-row.labels {
+  font-size: 0.82rem;
+  font-weight: 620;
+  padding-block: 0.6rem;
+}
+.account-row small:not(.member-id small:not([dir])) {
+  display: block;
+  margin-top: 0.18rem;
+}
+.account-row button,
+.department-row button {
+  color: var(--sea);
+  padding: 0.5rem 0.7rem;
+}
+.department-row span {
+  margin-inline-start: auto;
+}
+.department-row strong {
+  max-width: 60%;
+}
+.member-id {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.member-id > span {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--wash);
+  color: var(--sea);
+  height: 2.6rem;
+  width: 2.6rem;
+  flex: none;
+  font-weight: 650;
+  font-size: 0.8rem;
+}
+.account-directory .empty {
+  padding: 2rem;
+  text-align: center;
+}
+.account-directory .success,
+.password-notice {
+  padding: 0.8rem 1rem;
+  color: var(--sea);
+  background: var(--wash);
+  border-radius: 10px;
+}
+.account-modal {
+  background: var(--paper);
+  color: var(--text);
+  padding: 1.6rem;
+  width: min(94vw, 580px);
+  max-height: 92dvh;
+  box-sizing: border-box;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  box-shadow: 0 25px 85px #00172845;
+  overflow-wrap: anywhere;
+}
+.account-modal::backdrop {
+  background: #031a2d80;
+}
+.account-modal .close {
+  float: inline-end;
+  border: 0;
+  padding: 0.55rem;
+}
+.account-modal h2 {
+  font-size: 1.5rem;
+}
+.account-modal form {
+  margin-bottom: 0;
+}
+.account-modal .manage-actions {
+  gap: 0.3rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.6rem;
+}
+.manage-actions button {
+  padding: 0.45rem 0.55rem;
+  font-size: 0.83rem;
+}
+.role-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+.role-options legend {
+  padding: 0;
+  margin: 0.2rem 0 0.4rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.role-options label {
+  padding: 0.55rem 0.25rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  gap: 0.3rem;
+}
+.role-options label:has(:checked) {
+  background: var(--wash);
+  color: var(--sea);
+}
+.role-options input {
+  margin-block: 0;
+}
+.password-page {
+  max-width: 460px;
+  padding: 2.5rem 0.8rem;
+}
+.password-page article {
+  padding: 2rem;
+}
+.password-page svg {
+  color: var(--sea);
+}
+.password-hint button {
+  padding: 0.35rem 0.5rem;
+  border: none;
+  color: var(--sea);
+}
+[dir="rtl"] :is(.account-row, .department-row) button svg {
+  transform: scaleX(-1);
+}
+@media (max-width: 850px) {
+  .directory-filters {
+    grid-template-columns: 1fr 1fr;
+    padding: 0.8rem;
+  }
+  .account-row.labels {
+    display: none;
+  }
+  .account-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.55rem;
+    padding: 1rem;
+  }
+  .account-row > * {
+    grid-column: 1;
+  }
+  .account-row > div:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2/4;
+    max-width: 108px;
+  }
+  .account-row button {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .directory-tabs {
+    gap: 0.3rem;
+    padding: 0.55rem;
+  }
+  .directory-tabs button {
+    padding: 0.45rem;
+    font-size: 0.83rem;
+  }
+}
+@media (max-width: 540px) {
+  .account-modal {
+    padding: 1rem;
+  }
+  .role-options {
+    grid-template-columns: 1fr 1fr;
+  }
+  .directory-filters {
+    grid-template-columns: 1fr;
+  }
+  .directory-tabs svg:not(:last-child) {
+    display: none;
+  }
+  .directory-filters input,
+  .directory-filters select {
+    font-size: 1rem;
+  }
+  .password-page {
+    padding-top: 0.7rem;
+  }
+}

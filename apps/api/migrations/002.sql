@@ -1,0 +1,2 @@
+CREATE TABLE bookmark(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),org text,actor text,title text NOT NULL,view jsonb NOT NULL,at timestamptz DEFAULT now(),FOREIGN KEY(org,actor) REFERENCES member);
+INSERT INTO migration VALUES(2);

@@ -1,0 +1,21 @@
+name: Local build checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run track
+      - run: npm run assets
+      - run: npm run schema
+      - run: npm run verify
+      - run: node tools/release-check.mjs
+      - run: git diff --exit-code -- docs/openapi.json packages/generated.d.ts assets/manifests/schema.json docs/requirement-tracker.md

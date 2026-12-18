@@ -1,0 +1,96 @@
+{
+  "reportSha256": "6e42eb4db2c798aad70baedcd400a3a0cfa85337f89ffca042e9fa563269cf2f",
+  "commit": "7950003fff8a837f252551eb777055cfd8186e6d",
+  "packages": {
+    "fallopian-tube-female-left": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM529.KBQT.896"
+    },
+    "fallopian-tube-female-right": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM952.XJJV.857"
+    },
+    "kidney-female-left": {
+      "version": "v1.3",
+      "doi": "https://doi.org/10.48539/HBM449.JPXL.964"
+    },
+    "kidney-female-right": {
+      "version": "v1.3",
+      "doi": "https://doi.org/10.48539/HBM968.HSNL.854"
+    },
+    "ovary-female-left": {
+      "version": "v1.3",
+      "doi": "https://doi.org/10.48539/HBM695.KCXS.294"
+    },
+    "ovary-female-right": {
+      "version": "v1.3",
+      "doi": "https://doi.org/10.48539/HBM277.TVMB.676"
+    },
+    "pelvis-female": {
+      "version": "v1.3",
+      "doi": "https://doi.org/10.48539/HBM853.VCFM.778"
+    },
+    "ureter-female-left": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM343.JGCD.345"
+    },
+    "ureter-female-right": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM375.FNHZ.563"
+    },
+    "urinary-bladder-female": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM595.LMKX.573"
+    },
+    "uterus-female": {
+      "version": "v1.2",
+      "doi": "https://doi.org/10.48539/HBM627.VTKD.892"
+    }
+  },
+  "hashes": {
+    "fallopian-tube-female-left/3d-vh-f-fallopian-tube-l.glb": "34817c498e038b599b338f8a35e6c1b3cbda576255c4f2ecca6d9efdebac6c15",
+    "fallopian-tube-female-left/crosswalk.csv": "f220127b2844cae86ab057abffac6c4f3b2a269ff83ab1f294ab6d2f24eed877",
+    "fallopian-tube-female-left/metadata.yaml": "02e51ca7350a8f223b7223511d998de1a9993dd001cb647aae0ece9e70a1c66c",
+    "fallopian-tube-female-left/raw.manifest.csv": "f9b74157d0b1d9c3a86034b6c9607d1b2a5465bd8efb6f905f42679e4c1072ea",
+    "fallopian-tube-female-right/3d-vh-f-fallopian-tube-r.glb": "eec911de07307d1a27cfe27c939e3f3562590e5c419e27decaf3b1d7b13ab038",
+    "fallopian-tube-female-right/crosswalk.csv": "92d42e1cb3623fbcaa25cb1140bd95f1e5abfb31587a87817f9634b770410ce6",
+    "fallopian-tube-female-right/metadata.yaml": "4f4319d096dc52465e5fa0bd74dbb1da2bf1f338e134e5ce72ec4b652e72f2a1",
+    "fallopian-tube-female-right/raw.manifest.csv": "e23ba5d4b8a670a65f7c53f0e57a8e93f86070c86a8dab875598ce5ca2354a12",
+    "kidney-female-left/3d-vh-f-kidney-l.glb": "58f0227d45b14d7bcfd2ed05a7bcd76000051ea08d52f844feebd70d612f8084",
+    "kidney-female-left/crosswalk.csv": "19fbe87b7df8cf6b840456c7477ae5aaada30a7d535751d59e20941214bee445",
+    "kidney-female-left/metadata.yaml": "b33633ba10c746c4b11964f364c04dede35ed1110eb4f5383a956b71b6defe44",
+    "kidney-female-left/raw.manifest.csv": "8749fa577ab6a03cc5e934d0dd82f2c755365729144656979a87a69365dc2714",
+    "kidney-female-right/3d-vh-f-kidney-r.glb": "d80ee5a109a5cd5c90ca0770d1087e28786e2c545747cbae15a5ea22b4b0af86",
+    "kidney-female-right/crosswalk.csv": "a8b8cb5108a3e5baf6f94d35047db7c985a742dffecabd29bb0a93f650e93a36",
+    "kidney-female-right/metadata.yaml": "9c68af2a7e3ee822d12513848383ccdd0911c99474eda0bef87a0451f6747d57",
+    "kidney-female-right/raw.manifest.csv": "523c5235f207f5f4e35d23b2d81e708486b2aa3f558b62839d30a312059ba4ff",
+    "ovary-female-left/3d-vh-f-ovary-l.glb": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609",
+    "ovary-female-left/crosswalk.csv": "a3487f60aa9aad8c8bf4fba037b58bebeb8c84d3ed44ecb37ae19f6c25a9b943",
+    "ovary-female-left/metadata.yaml": "a1d06507bc691dd51f8638c9226c88bb8a41d933c4959a9b48b3597bc16baa61",
+    "ovary-female-left/raw.manifest.csv": "6cec66bf3945ebbc4c57e4a9cab3bb17e4268df92934ef63c440b46e340c405a",
+    "ovary-female-right/3d-vh-f-ovary-r.glb": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8",
+    "ovary-female-right/crosswalk.csv": "40fec47dfddb4b9f91343c191fd4b9c602c971a905b4917282a32b7f34b0b518",
+    "ovary-female-right/metadata.yaml": "e461aedbf5cb32833fab1a15b3ee705c48a5d08002ed1126e850ffb5b3ccb30b",
+    "ovary-female-right/raw.manifest.csv": "29d2c31f68d5740d06e524907fb1056b3cdbe80f59a39657bd304966413e47f3",
+    "pelvis-female/3d-vh-f-pelvis.glb": "6ef3436e42b7203afcdfa075e57098e97c4e1aaaec08cfdacf6300ba3d5a551d",
+    "pelvis-female/crosswalk.csv": "0bfeff126f5707b6ca58160af4cf192143453380be8e528f86d20898df30c48b",
+    "pelvis-female/metadata.yaml": "480ea0f1bf2422fd5cd96a3f8824b52c1ec12ea68d01960a4e8e1133b30c6bb7",
+    "pelvis-female/raw.manifest.csv": "c81cdb88ea4f504e66f1d31455a9e6f0606d07bf06b826adeeb986a26e5f93b2",
+    "ureter-female-left/3d-vh-f-ureter-l.glb": "a530ed1b4064221db5d3e82774911a9735ebe6c878ec2671be3faff7cf849df9",
+    "ureter-female-left/crosswalk.csv": "8034e49d56d90a392529bbed30813a23f9cf4f46ea164afc476dab8f3d9c49b9",
+    "ureter-female-left/metadata.yaml": "690919f8369c78e6ce35ede52caa2dfa2dc08ec43986bd993aafefab7a7cb2af",
+    "ureter-female-left/raw.manifest.csv": "155b900cee4a805eb46e31a10ecf2521613e723e8800ff61e56c29cf0d97574d",
+    "ureter-female-right/3d-vh-f-ureter-r.glb": "5f800b7dfd8056054ee030fad32de4e648920fbf1bada134fb989b2cc66f4436",
+    "ureter-female-right/crosswalk.csv": "87bcf9e5b2f330229919c6bf79660500f00ea5f6f3ebfc7c1e24c5b511553355",
+    "ureter-female-right/metadata.yaml": "e63d55e3ba4618a6c7f788842c35d99c9bac66a877e54a0c0827d8b7b13e0451",
+    "ureter-female-right/raw.manifest.csv": "db30d14bc264c3456c01cd13170e73d08f87ffb238bb29b62887bd20ea8fba33",
+    "urinary-bladder-female/3d-vh-f-urinary-bladder.glb": "4bec5fdc117cbc4247a7d16f22f320717264f0fe7cae75fcb2e06432e1ab1a3c",
+    "urinary-bladder-female/crosswalk.csv": "7a0af24763e19d0a3ab48713087220ef5763d2fc7ddc7e553f241b55fc1caeb9",
+    "urinary-bladder-female/metadata.yaml": "224bb393756b14ba97630ccf23b9baab9b21b5e6f63ce0c17af1b1bed3677b2c",
+    "urinary-bladder-female/raw.manifest.csv": "e7c2a255e146f376033abbd257625dba972378915d5d4c72ecadfed940145cf1",
+    "uterus-female/3d-vh-f-uterus.glb": "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864",
+    "uterus-female/crosswalk.csv": "d30bd7a11810bdc964543dfd675ad859b81f8f36997efeff95f48d48a5050b06",
+    "uterus-female/metadata.yaml": "982c33ac652ccd45c2e42f7c52a3a80942f0389cd4ab31071346a164dd3e130f",
+    "uterus-female/raw.manifest.csv": "6f3266ab09d09644867e40a566b4410c1e64cb71fd49b9d408fe22536156c4a2"
+  }
+}

@@ -1,0 +1,6 @@
+packages/generated.d.ts
+docs/
+assets/
+node_modules/
+.local/
+dist/

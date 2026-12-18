@@ -1,0 +1,3 @@
+# Initial threat model
+
+Treat the browser, user input, files, notes, generated text and integration responses as untrusted. Protect identity, teaching submissions, encounter data, review decisions and audit history. Test cross-tenant guessing, privilege confusion, session replay, stale revisions, key leakage, hostile model resources, duplicate exports and unauthorized transfer. Use scoped queries, expiring opaque sessions, same-origin policy, validation, minimal logging, append-only events and local-only integrations. Host compromise and malicious operators remain risks. This development host has no institutional encryption, managed keys, SSO, MFA, independent audit vault, reviewed retention policy or external security assessment. Never enter real information.

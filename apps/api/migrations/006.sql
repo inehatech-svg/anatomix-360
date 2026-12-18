@@ -1,0 +1,3 @@
+CREATE TABLE outbox(org text,encounter uuid,version integer,author text,job uuid DEFAULT gen_random_uuid(),status text DEFAULT 'pending',attempts integer NOT NULL DEFAULT 0,at timestamptz DEFAULT now(),PRIMARY KEY(org,job),UNIQUE(org,encounter,version),FOREIGN KEY(org,encounter,author) REFERENCES assignment);
+CREATE TABLE synthetic_hms(org text,job uuid,snapshot jsonb NOT NULL,received timestamptz DEFAULT now(),PRIMARY KEY(org,job),FOREIGN KEY(org,job) REFERENCES outbox);
+INSERT INTO migration VALUES(6);

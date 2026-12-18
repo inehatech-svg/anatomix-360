@@ -1,0 +1,2 @@
+CREATE TABLE revision(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),org text,actor text,previous uuid REFERENCES revision,record jsonb NOT NULL,state text NOT NULL DEFAULT 'draft',reviewer text,reviewed timestamptz,at timestamptz DEFAULT now(),FOREIGN KEY(org,actor) REFERENCES member,FOREIGN KEY(org,reviewer) REFERENCES member);
+INSERT INTO migration VALUES(3);

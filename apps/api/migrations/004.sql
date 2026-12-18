@@ -1,0 +1,5 @@
+CREATE TABLE classroom(org text,owner text,id uuid DEFAULT gen_random_uuid(),lesson jsonb NOT NULL,answer text NOT NULL,code text NOT NULL,expires timestamptz NOT NULL,revision integer NOT NULL DEFAULT 1,state jsonb NOT NULL,PRIMARY KEY(org,id),FOREIGN KEY(org,owner) REFERENCES member);
+CREATE TABLE participant(org text,room uuid,actor text,joined timestamptz,submission jsonb,PRIMARY KEY(org,room,actor),FOREIGN KEY(org,room) REFERENCES classroom,FOREIGN KEY(org,actor) REFERENCES member);
+CREATE TABLE teaching_event(org text,room uuid,revision integer,at timestamptz DEFAULT now(),state jsonb NOT NULL,PRIMARY KEY(org,room,revision),FOREIGN KEY(org,room) REFERENCES classroom);
+CREATE TABLE practice(org text,actor text,id uuid DEFAULT gen_random_uuid(),case_id text NOT NULL,room uuid,started timestamptz DEFAULT now(),reasoning jsonb,PRIMARY KEY(org,id),FOREIGN KEY(org,actor) REFERENCES member,FOREIGN KEY(org,room) REFERENCES classroom);
+INSERT INTO migration VALUES(4);
